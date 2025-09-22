@@ -1,0 +1,15 @@
+html, body {
+  min-height: 100%;
+}
+body {
+  background: linear-gradient(135deg, #48cce4, #b8eff3);
+  background-attachment: fixed;
+  color: #212529;
+}
+.card {
+  backdrop-filter: blur(2px);
+  background: rgba(255,255,255,0.9);
+}
+.navbar {
+  backdrop-filter: blur(4px);
+}
